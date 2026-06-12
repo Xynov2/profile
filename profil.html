@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Portfolio Profil | Rayhan</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Background glow blobs -->
+    <div class="bg">
+      <span class="blob b1"></span>
+      <span class="blob b2"></span>
+      <span class="blob b3"></span>
+    </div>
+
+    <main class="wrap">
+      <section class="card">
+        <header class="top">
+          <div class="avatar-wrap">
+            <div class="avatar">R</div>
+            <div class="ring"></div>
+          </div>
+
+          <div class="title">
+            <h1>Rayhan</h1>
+            <p class="subtitle">
+              Kelas 12 • Calon Teknik Informatika • Suka logika & ngoding
+            </p>
+
+            <div class="chips">
+              <span class="chip">HTML</span>
+              <span class="chip">CSS</span>
+              <span class="chip">Problem Solving</span>
+              <span class="chip">UTBK</span>
+            </div>
+          </div>
+
+          <a class="btn ghost" href="#kontak">Kontak</a>
+        </header>
+
+        <div class="content">
+          <div class="grid">
+            <article class="box">
+              <h2>Tentang Saya</h2>
+              <p>
+                Saya suka bikin hal yang rapi dan “berasa hidup” lewat UI/UX.
+                Fokus saya: konsisten, cepat, dan enak dilihat.
+              </p>
+            </article>
+
+            <article class="box">
+              <h2>Target 2026</h2>
+              <ul class="list">
+                <li>Masuk PTN (Teknik Informatika)</li>
+                <li>Portofolio 5 project web</li>
+                <li>Belajar algoritma & logika</li>
+              </ul>
+            </article>
+          </div>
+
+          <article class="box wide">
+            <h2>Project Highlights</h2>
+            <div class="projects">
+              <div class="project">
+                <div class="dot"></div>
+                <div>
+                  <h3>Profil Portfolio</h3>
+                  <p>Landing page profil dengan glow + animasi modern.</p>
+                </div>
+              </div>
+              <div class="project">
+                <div class="dot"></div>
+                <div>
+                  <h3>To-Do App (Next)</h3>
+                  <p>Rencana: CRUD + LocalStorage biar bisa simpan tugas.</p>
+                </div>
+              </div>
+              <div class="project">
+                <div class="dot"></div>
+                <div>
+                  <h3>UTBK Tracker (Next)</h3>
+                  <p>Catatan belajar + progress bar + checklist harian.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="actions">
+              <button class="btn primary" id="btnMotivasi">
+                Klik Motivasi ⚡
+              </button>
+              <button class="btn neon" id="btnToggle">Toggle Glow ✨</button>
+            </div>
+          </article>
+
+          <footer class="footer" id="kontak">
+            <div class="contact">
+              <span class="tag">Instagram</span>
+              <span class="value">@muhammadrayhan2</span>
+            </div>
+            <div class="contact">
+              <span class="tag">Email</span>
+              <span class="value">rayhan150107@gmail.com</span>
+            </div>
+            <div class="contact">
+              <span class="tag">GitHub</span>
+              <span class="value">github.com/rayhan</span>
+            </div>
+          </footer>
+        </div>
+      </section>
+    </main>
+
+    <script>
+      const btnMotivasi = document.getElementById("btnMotivasi");
+      const btnToggle = document.getElementById("btnToggle");
+      const card = document.querySelector(".card");
+
+      const quotes = [
+        "Bukan jenius yang bikin menang—konsisten yang bikin beda. 🔥",
+        "Sedikit setiap hari > kebut semalam. ⚡",
+        "Kamu nggak telat, kamu lagi proses. Gas terus. 🚀",
+        "Kalau pusing, berarti otakmu lagi upgrade. 🧠✨",
+      ];
+
+      btnMotivasi.addEventListener("click", () => {
+        const q = quotes[Math.floor(Math.random() * quotes.length)];
+        alert(q);
+      });
+
+      btnToggle.addEventListener("click", () => {
+        card.classList.toggle("glow-off");
+      });
+    </script>
+  </body>
+</html>
